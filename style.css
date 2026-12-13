@@ -1,14 +1,8 @@
 button{
-    background-color: antiquewhite;
-}
-#p1{
-    background-color: rgb(226, 211, 94);
-}
-
-#p2{
-    background-color: rgb(114, 224, 224);
-}
-.blackcul{
-    background-color: black;
     color: white;
+    background-color: black;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+
 }
