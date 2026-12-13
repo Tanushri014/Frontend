@@ -20,3 +20,37 @@ console.log("hello")
 }
 
 test();
+//in js the scope of local variable is not limited to the function only 
+
+let n1=10
+let n2=20
+let n3=n1+n2
+console.log(`the result is ${n3}`)
+
+
+
+let num=27
+
+
+function checkPrime(number){
+let counter=0
+for(let i=1;i<number;i++){
+    if(number%i==0){
+        counter++
+    }
+}
+if(counter==2){
+    console.log(`the number${number} is prime`)
+}
+else{
+    console.log(`the number${number} is  not prime`)
+}
+
+}
+
+const result=parseInt(prompt("enter num"))
+checkPrime(result)
+//palindrome
+//armstrong
+//countletters in word
+//vowel count
