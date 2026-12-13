@@ -9,3 +9,14 @@ console.log(b)
 
 
 console.log(typeof(a))
+
+//function
+var global=10;
+function test(){
+    let local=80
+    console.log(local)
+    console.log(global)
+console.log("hello")
+}
+
+test();
