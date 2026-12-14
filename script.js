@@ -54,3 +54,26 @@ checkPrime(result)
 //armstrong
 //countletters in word
 //vowel count
+
+
+function checkPalindrome(name){
+    //convert string into char array
+    let arr=name.split("")//['m','a','d','a','m'].
+    //then do the reverse
+    //- Reverses the array.
+// - Result: ['m','a','d','a','m'].
+    let rev=arr.reverse().join("")
+    //join join("")
+// - Converts the array back into a string.
+// - Result: "madam".
+    let answer=false;
+    //store it in reverse order
+    //check equality 
+    //return  boolean 
+    if(name==rev){
+        answer= true;
+    }
+    return answer;
+}
+
+console.log(checkPalindrome("madam"))
